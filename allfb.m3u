@@ -1,14 +1,8 @@
 #EXTM3U
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4hykv0pq0j.png" group-title="Gavang",06/12 07:00 | Atletico Bucaramanga vs Millonarios
-https://live2.zktsva.app/live/307240.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8pl6dqwz.png" group-title="Gavang",06/12 09:00 | Wellington Phoenix vs Adelaide United
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09h5nn05rz8.png" group-title="Gavang",06/12 10:00 | Cruz Azul vs Toluca
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwnkx1ryo.png" group-title="Gavang",06/12 13:00 | Sydney FC vs Melbourne Victory
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjdzj8m2w.png" group-title="Gavang",06/12 13:00 | Gamba Osaka vs Yokohama F. Marinos
 https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwnkx1ryo.png" group-title="Gavang",06/12 13:00 | Sydney FC vs Melbourne Victory
-https://live2.zktsva.app/live/432017.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkd26yrz8.png" group-title="Gavang",06/12 14:00 | Kashiwa Reysol vs Avispa Fukuoka
 https://live2.zktsva.app/live/301238.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8dnngqwz.png" group-title="Gavang",06/12 14:00 | Machida Zelvia vs Okayama
@@ -46,15 +40,13 @@ https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8d371qwz.png" group-title="Gavang",06/12 21:00 | Troyes vs Lyon
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhny6dxqvy.png" group-title="Gavang",06/12 21:00 | Everton vs Fulham
-https://live2.zktsva.app/live/432017.m3u8
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h68n94moj.png" group-title="Gavang",06/12 21:00 | Newcastle United vs Sunderland
 https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh903w4m7v.png" group-title="Gavang",06/12 21:30 | Schalke 04 vs Borussia Dortmund
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghe6x5kr6o.png" group-title="Gavang",06/12 22:15 | Athletic Club vs Real Madrid
 https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh9ox2wm7v.png" group-title="Gavang",06/12 22:30 | CF Estrela Amadora SAD vs Gil Vicente
-https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkde5lr1g.png" group-title="Gavang",06/12 22:30 | Rio Ave vs Casa Pia AC
 https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwyxy0ryo.png" group-title="Gavang",06/12 23:00 | Trabzonspor vs Corum FK
@@ -66,7 +58,7 @@ https://live2.zktsva.app/live/126492.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghnj03nm0v.png" group-title="Gavang",06/12 23:30 | SV 07 Elversberg vs VfB Stuttgart
 https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjdk42m2w.png" group-title="Gavang",07/12 00:00 | Juventus vs Udinese
-https://live2.zktsva.app/live/432017.m3u8
+https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjd86km2w.png" group-title="Gavang",07/12 00:00 | AC Horsens vs FC Copenhagen
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhn6dpyqvy.png" group-title="Gavang",07/12 00:30 | Getafe vs Valencia CF
@@ -92,11 +84,11 @@ https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghgkk82m0v.png" group-title="Gavang",07/12 08:00 | CA Rosario Central vs Boca Juniors
 https://live2.zktsva.app/live/796315.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyh844jjr1g.png" group-title="Gavang",07/12 09:07 | Club Deportivo Guadalajara vs Rayados de Monterrey
-https://live2.zktsva.app/live/306290.m3u8
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1nj8zq0j.png" group-title="Gavang",07/12 15:30 | Persiku Kudus vs Sumsel United
 https://live2.zktsva.app/live/294335.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhgldp9rep.png" group-title="Gavang",07/12 15:30 | Rans Nusantara FC vs Barito Putera
-https://live2.zktsva.app/live/741294.m3u8
+https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5ld1yql0.png" group-title="Gavang",07/12 16:00 | Dagon Star United vs Chinland FC
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxegxlqo9.png" group-title="Gavang",07/12 17:30 | Araz Nakhchivan vs Qarabag
@@ -109,12 +101,10 @@ https://live2.zktsva.app/live/300523.m3u8
 https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hkzod6rz8.png" group-title="Gavang",07/12 19:15 | Al Zulfi vs Damac
 https://live2.zktsva.app/live/289650.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4gv6kr8k.png" group-title="Gavang",07/12 20:00 | Pyrgos AFC vs Kallithea
-https://live2.zktsva.app/live/741294.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergphko3l0r8k.png" group-title="Gavang",07/12 20:00 | Chanmari FC vs Nagaland
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergphko3l0r8k.png" group-title="Gavang",07/12 20:00 | Nagaland vs Chanmari FC
 https://live2.zktsva.app/live/303098.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhk5l9omd7.png" group-title="Gavang",07/12 20:00 | Japan U17 vs France U17
-https://live2.zktsva.app/live/432017.m3u8
+https://live2.zktsva.app/live/741294.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn2d93m0v.png" group-title="Gavang",07/12 20:40 | Abha vs Al Kholood
 https://live2.zktsva.app/live/304565.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhg58nvrep.png" group-title="Gavang",07/12 20:45 | Pakhtakor vs Tractor S.C.
@@ -137,79 +127,39 @@ https://live2.zktsva.app/live/432017.m3u8
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8v0j2qwz.png" group-title="Gavang",07/12 23:00 | Al-Wasl SC vs Al Ittihad
 https://live2.zktsva.app/live/304565.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/ae8b4f6a04566bef03fe503ce4af30f1.png!w80" group-title="Football",2026-12-06 06:30 | Jamaica Nữ vs ĐTQG nữ Canada  | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live.hztx2020.com/live/14762547_d468524069051aa373c65e0f79cff454_autoChange.m3u8?auth_key=1796528973-0-0-8c747fae036cc03ffdad94263e211556
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/70c92764e181ce7abe6176c411a93fe3.png!w80" group-title="Football",2026-12-06 07:00 | Bucaramanga vs CLB Millonarios | BLV BLV Cozy
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/87379114.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/b997a2811a0caed43ff38b631a708420.png!w80" group-title="Football",2026-12-06 07:00 | CLB Deportivo Cali vs CLB America de Cali | BLV BLV SODA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/02456966.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/3f82122a48e98eaccc5e71307eba801a.png!w80" group-title="Football",2026-12-06 07:30 | Detroit Pistons vs Đội bóng rổ Boston Celtics | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/f1b7c49790e05778f194ed436515b240.png!w80" group-title="Football",2026-12-06 07:30 | CLB New England Revolution vs CLB Columbus Crew | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/8e1e189812b7c939bcbeb55a07ef6a2e.png!w80" group-title="Football",2026-12-06 08:00 | Motagua vs CLB Lobos UPNFM  | BLV BLV ROCKSTAR
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/1162efa593827d2a7566b5862dee72e4.png!w80" group-title="Football",2026-12-06 09:00 | Wellington Phoenix vs CLB Adelaide United | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/4512175b1415f69816e816160093bcc0.png!w80" group-title="Football",2026-12-06 10:00 | Portland Trail Blazers vs Memphis Grizzlies | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/2addd50487c8f61276d5fff8714f6a5c.png!w80" group-title="Football",2026-12-06 10:00 | Cruz Azul vs Toluca | BLV BLV GIÀ LÀNG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/14830711.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/1378fd08dd9c93b8b32faec38114cc24.png!w80" group-title="Football",2026-12-06 11:00 | Melbourne Tigers vs Brisbane Bullets | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/771a93ae7f62b1a47a71c3d62b89dca3.png!w80" group-title="Football",2026-12-06 12:00 | Gangwon vs CLB Seoul | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png!w80" group-title="Football",2026-12-06 12:00 | Sanfrecce Hiroshima vs Vissel Kobe | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/64656d413393bbf84730b123a43cb876.png!w80" group-title="Football",2026-12-06 12:00 | Incheon vs Seoul Samsung Thunders | BLV BLV ROCKSTAR
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80" group-title="Football",2026-12-06 12:00 | Busan KTF Sonicboom vs KCC Egis | BLV BLV TARZAAN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/ee2117f952745163fecfa4b74a6a2bea.png!w80" group-title="Football",2026-12-06 12:00 | CLB Jeonbuk Hyundai Motors vs Incheon United | BLV 
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/c834bd71b717263c6b93a5b5c1bf1ec7.png!w80" group-title="Football",2026-12-06 13:00 | Sydney FC vs Melbourne Victory | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https
 #EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/090eeb1513e8f1d0cf6d8647d10b2eea.png!w80" group-title="Football",2026-12-06 12:00 | Daejeon vs CLB Ulsan Hyundai  | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/91008a96b5de8c75376d17057f89890e.png!w80" group-title="Football",2026-12-06 13:00 | Gamba Osaka vs Yokohama F. Marinos | BLV 
+https://live3.hztx2020.com/live/14624255_dd5a0b3d422b19683049ee5ab3ba3545_autoChange.m3u8?auth_key=1796551437-0-0-bec1ffe0f9d0efa40f5b94cacb926198
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/c81d5ff7a33a4f6a9312a8703f619352.png!w80" group-title="Football",2026-12-06 12:00 | Sanfrecce Hiroshima vs Vissel Kobe | BLV BLV TEPPY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https
+https://live05.wecile.app/live/33860426.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/ee2117f952745163fecfa4b74a6a2bea.png!w80" group-title="Football",2026-12-06 12:00 | CLB Jeonbuk Hyundai Motors vs Incheon United | BLV 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live2.hztx2020.com/live/14624257_780a26ef109acf62ba3848dd0c9376c4_autoChange.m3u8?auth_key=1796551437-0-0-c7044ea4f4199ff0e88d74760c3cca4e
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/771a93ae7f62b1a47a71c3d62b89dca3.png!w80" group-title="Football",2026-12-06 12:00 | Gangwon vs CLB Seoul | BLV 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live1.hztx2020.com/live/14624256_e93789fec71f30d9152ffcf50ba6155e_autoChange.m3u8?auth_key=1796551437-0-0-a05b695d0d80bd41f0139b8b4edad110
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/91008a96b5de8c75376d17057f89890e.png!w80" group-title="Football",2026-12-06 13:00 | Gamba Osaka vs Yokohama F. Marinos | BLV BLV PEPSI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/59444581.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/64656d413393bbf84730b123a43cb876.png!w80" group-title="Football",2026-12-06 12:00 | Incheon vs Seoul Samsung Thunders | BLV 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live.hztx2020.com/live/14301026_99a6599e55e493b8b302cbba802d868f_autoChange.m3u8?auth_key=1796551436-0-0-490cb670a9b14c2bb41b13acac7ecc30
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/624b1a84ff50919f44835640108bdd42.png!w80" group-title="Football",2026-12-06 12:00 | Busan KTF Sonicboom vs KCC Egis | BLV 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live1.hztx2020.com/live/14301027_bd134b62bcfc1b40fcd9a18f140c0201_autoChange.m3u8?auth_key=1796551436-0-0-e66ea3e29c9f739bab6440f433295631
 #EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/eba4bbba15054de591179e0001ab718b.png!w80" group-title="Football",2026-12-06 13:00 | Sydney vs Perth Wildcats | BLV 
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/c834bd71b717263c6b93a5b5c1bf1ec7.png!w80" group-title="Football",2026-12-06 13:00 | Sydney FC vs Melbourne Victory | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https
@@ -501,7 +451,7 @@ https://live05.wecile.app/live/18812304.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https://live05.wecile.app/live/14707124.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/205111004b08c5b99ee531ade038964e.png!w80" group-title="Football",2026-12-07 20:00 | FC Chanmari vs Nagaland | BLV BLV REDBULL
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/0d3bb2d6888675737416820204aa951f.png!w80" group-title="Football",2026-12-07 20:00 | Nagaland vs FC Chanmari | BLV BLV REDBULL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https://live05.wecile.app/live/49572724.m3u8
@@ -537,22 +487,47 @@ https://live05.wecile.app/live/75748097.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https://live05.wecile.app/live/18812304.m3u8
-#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/napoli-597" group-title="Đang phát" , 06-12-2026 02:45 ⚽ Napoli vs Lecce [LIVE] (Lẩu Ếch)
-https://cdnhls.xbdbotv.live/live/MTk3MTM0Nzk6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOmN5OXg0azE2bTR4NDY2M2QzaDZlNW5zNw/index.m3u8
-#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/lens-271" group-title="Đang phát" , 06-12-2026 02:45 ⚽ Lens vs Le Havre [LIVE] (SAPPHIRE)
-https://cdnhls.xbdbotv.live/live/MTk3MTU1Mjk6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmFoZ2puYXB3cmJrbGt3dDc5OXlrNnlnMQ/index.m3u8
-#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/fc-barcelona-83" group-title="Đang phát" , 06-12-2026 03:00 ⚽ FC Barcelona vs Celta Vigo [LIVE] (Vịt Nướng)
-https://cdnhls.xbdbotv.live/live/MTk3MzI1OTk6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnZlZHV6d2cybmtmc3l1b2pqcGRrZ3VncA/index.m3u8
-#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Đang phát" , 06-12-2026 03:00 ⚽ Brentford vs Manchester City [LIVE] (HÀU NƯỚNG)
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNzE6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVxYXlxdGtmZDk4NTBmendwcGVrYmFhZA/index.m3u8
-#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Đang phát" , 06-12-2026 03:00 ⚽ Brentford vs Manchester City [LIVE] (NEM NƯỚNG )
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNzE6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OndlZHB2eHpoNnE4am16cGJnazA2eGNrcA/index.m3u8
-#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/brentford-236" group-title="Đang phát" , 06-12-2026 03:00 ⚽ Brentford vs Manchester City [LIVE] (TÔM CHIÊN)
-https://cdnhls.xbdbotv.live/live/MTk3MjIwNzE6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmJ0NHUyY3NocnNvcmZ3aTRvOHhscGRzdQ/index.m3u8
-#EXTINF:-1 group-title="Source 3" , 06-12-2026 09:45 ⚽ Napoli vs Lecce (NGƯỜI TRÂU)
-#EXTINF:-1 group-title="Source 3" , 06-12-2026 10:00 ⚽ Brentford vs Manchester City (NGƯỜI NHỆN)
-#EXTINF:-1 group-title="Source 3" , 06-12-2026 10:00 ⚽ FC Barcelona vs RC Celta (NGƯỜI RÂM)
-#EXTINF:-1 group-title="Source 3" , 06-12-2026 11:00 ⚽ Sporting Braga vs FC Arouca (NGƯỜI CÁO)
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/bc74439d19c8bbaa17c57406b120b86d.png!w80" group-title="Football",2026-12-07 23:00 | Al Qadisiya vs Al Shamal | BLV BLV C2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/08552895.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/3cd0dc57966a8b1f8536dd0016179664.png!w80" group-title="Football",2026-12-07 23:00 | Ludogorets Razgrad vs CLB Cherno More Varna | BLV BLV STING
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/14707124.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/483f6ade158f44eb24849b6076377355.png!w80" group-title="Football",2026-12-08 00:00 | Kasimpasa vs Goztepe | BLV BLV MOUNTAIN DEW
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/87547578.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/25012a27dbe4348c4aae7cb2f083bcff.png!w80" group-title="Football",2026-12-08 00:00 | Panetolikos vs Atromitos | BLV BLV SAMURAI
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/07808742.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/8089e760b9d728fbecc6efe12cdf52a1.png!w80" group-title="Football",2026-12-08 00:00 | Rijeka vs Lok. Zagreb | BLV BLV  KHÔNG ĐỘ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/41943555.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/3e724dc0e6fffd01a630b65af348fab6.png!w80" group-title="Football",2026-12-08 00:30 | CLB Venezia vs U.S. Sassuolo Calcio | BLV BLV RỒNG ĐỎ
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/88508431.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/cd6fd11fd9ca07c46747cb03b87f4dbb.png!w80" group-title="Football",2026-12-08 00:30 | Cordoba vs CLB Las Palmas | BLV BLV SPRITE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/75748097.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/c5beffcdc88a77f8494e85108b306062.png!w80" group-title="Football",2026-12-08 01:00 | Viborg vs Sonderjyske | BLV BLV FANTA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/16226575.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/fe2e0149c2ee47aee1338f2b152e2962.png!w80" group-title="Football",2026-12-08 01:00 | CLB Wisla Plock vs Slask Wroclaw | BLV BLV WARRIOR
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/97885009.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/48f908d6c42e0bf4e9f83c4841d76bea.png!w80" group-title="Football",2026-12-08 01:15 | Esteghlal FC vs Neftchi Fargona | BLV BLV 7UP
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/78905744.m3u8
+#EXTINF:-1 group-title="Source 3" , 06-12-2026 10:30 ⚽ Sporting Braga vs FC Arouca (NGƯỜI CÁO)
 #EXTINF:-1 group-title="Source 3" , 06-12-2026 14:00 ⚽ Nacional Montevideo vs CA Juventud (NGƯỜI SÓI)
 #EXTINF:-1 group-title="Source 3" , 06-12-2026 17:00 ⚽ Cruz Azul vs Toluca (NGƯỜI SÓI)
 #EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/shanghai-port-5751" group-title="Đang phát" , 06-12-2026 18:00 ⚽ Shanghai Port vs Yunnan Yukun [LIVE] (SAPPHIRE)
@@ -586,11 +561,31 @@ https://cdnhls.xbdbotv.live/live/MTk3MjIwNjQ6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnJ
 https://cdnhls.xbdbotv.live/live/MTk3MjIwNjQ6eGF6NjVwbnRsYnVzMmFsbGFrMXk3bTdyOm93OWhqdjI3bGw5NjM1ZDlhY3cxOWk3dw/index.m3u8
 #EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/tottenham-hotspur-6" group-title="Đang phát" , 06-12-2026 23:30 ⚽ Tottenham Hotspur vs Arsenal [LIVE] (TIGER)
 https://cdnhls.xbdbotv.live/live/MTk3MjIwNjQ6ZDBuMm5wczd6c2ZuaXBpZ290dzI4bDd4OmdraXNwd2FyeXF2anAxNzN5NXQ1bW1ldw/index.m3u8
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/juventus-625" group-title="Đang phát" , 07-12-2026 00:00 ⚽ Juventus vs Udinese [LIVE] (NEM NƯỚNG )
+https://cdnhls.xbdbotv.live/live/MTk3MTM0ODM6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmFrbzBxOG40ZDhqdzIyYzI2MWExN2NsaA/index.m3u8
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/juventus-625" group-title="Đang phát" , 07-12-2026 00:00 ⚽ Juventus vs Udinese [LIVE] (TÔM CHIÊN)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0ODM6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OnF2ZWdrOGFvNnhyZjF5NmtzazFod2hrcQ/index.m3u8
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/juventus-625" group-title="Đang phát" , 07-12-2026 00:00 ⚽ Juventus vs Udinese [LIVE] (333)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0ODM6bHEzbHRwejVpcXZwcnF4Ym42cmVlc3Q2OmpzczY4M3NyMTN2NW1vbm55ODY1ZTBsOQ/index.m3u8
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/getafe-106" group-title="Đang phát" , 07-12-2026 00:30 ⚽ Getafe vs Valencia [LIVE] (SAPPHIRE)
+https://cdnhls.xbdbotv.live/live/MTk3MzI1OTg6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOmNueXN2d2Q3dXc0d3czcTd1M2YxdGx0Yg/index.m3u8
 #EXTINF:-1 group-title="Source 3" , 07-12-2026 01:00 ⚽ Shanghai Port vs Yunnan Yukun (NGƯỜI NẶN)
 #EXTINF:-1 group-title="Source 3" , 07-12-2026 01:00 ⚽ Ninh Binh FC vs Cong An Ha Noi FC (NGƯỜI RÂM)
 #EXTINF:-1 group-title="Source 3" , 07-12-2026 01:00 ⚽ Song Lam Nghe An vs CLB Thanh Hoa (NGƯỜI CAT)
 #EXTINF:-1 group-title="Source 3" , 07-12-2026 01:30 ⚽ Genoa vs Torino (NGƯỜI CÁO)
 #EXTINF:-1 group-title="Source 3" , 07-12-2026 02:00 ⚽ Burnley vs Preston North End (NGƯỜI NHỆN)
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/milan-113" group-title="Đang phát" , 07-12-2026 02:45 ⚽ Milan vs Parma [LIVE] (Vịt Nướng)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0ODE6aGd5eDdwZGEwMmRlNWExZXZhMThvNnRnOnNwNWlzazU2cnoydTF0d2U3cHRyMHY3Mg/index.m3u8
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/milan-113" group-title="Đang phát" , 07-12-2026 02:45 ⚽ Milan vs Parma [LIVE] (HÀU NƯỚNG)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0ODE6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnVkOHRtZG5pNTJ6dTdtaGFuMXhsdXE2cw/index.m3u8
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/milan-113" group-title="Đang phát" , 07-12-2026 02:45 ⚽ Milan vs Parma [LIVE] (Lẩu Ếch)
+https://cdnhls.xbdbotv.live/live/MTk3MTM0ODE6YThsY2E2YTk4dWpna3Q2bXcydDZwYXRxOnYweDBlNnJucW50NnVncGJyc3M4aTdkMw/index.m3u8
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atletico-madrid-7980" group-title="Đang phát" , 07-12-2026 03:00 ⚽ Atlético Madrid vs Real Betis [LIVE] (SAPPHIRE)
+https://cdnhls.xbdbotv.live/live/MTk3MzI2MDA6eXBqMzI4bjh1Yml0YmtnMXM2b3N4eGNqOnFjbW0wMnIwbmR5d2o2dG91a2dmMnF3ag/index.m3u8
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atletico-madrid-7980" group-title="Đang phát" , 07-12-2026 03:00 ⚽ Atlético Madrid vs Real Betis [LIVE] (NEM NƯỚNG )
+https://cdnhls.xbdbotv.live/live/MTk3MzI2MDA6dWppY2ViaXFnN2Fmazdhendla3Q3azE3OmNpZGMya3VzNjVkb3JlMXQxb3huMWkxZA/index.m3u8
+#EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/atletico-madrid-7980" group-title="Đang phát" , 07-12-2026 03:00 ⚽ Atlético Madrid vs Real Betis [LIVE] (TÔM CHIÊN)
+https://cdnhls.xbdbotv.live/live/MTk3MzI2MDA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6OmY3ZG8wZHV6dWx5NGZucHVnOTMwODQxOQ/index.m3u8
 #EXTINF:-1 group-title="Source 3" , 07-12-2026 03:00 ⚽ CA Osasuna vs Elche (NGƯỜI RÂM)
 #EXTINF:-1 group-title="Source 3" , 07-12-2026 04:00 ⚽ Newcastle United vs Sunderland (NGƯỜI NẶN)
 #EXTINF:-1 group-title="Source 3" , 07-12-2026 04:00 ⚽ Everton vs Fulham (NGƯỜI SÓI)
