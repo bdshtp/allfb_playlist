@@ -1,14 +1,4 @@
 #EXTM3U
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekh2vnzwrep.png" group-title="Gavang",25/12 14:00 | Tai Po vs Eastern SC
-https://live2.zktsva.app/live/306290.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghnl3x3m0v.png" group-title="Gavang",25/12 17:00 | PFK Zaqatala vs Shahdagh Qusar
-https://live2.zktsva.app/live/795819.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dj2ryohlwpp5q1z.png" group-title="Gavang",25/12 18:00 | Al Shorta vs Al Quwa Al Jawiya
-https://live2.zktsva.app/live/301263.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwn4n5ryo.png" group-title="Gavang",25/12 19:00 | Chainat Hornbill FC vs BEC Tero Sasana
-https://live2.zktsva.app/live/931452.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/jw2r09hk89ddrz8.png" group-title="Gavang",25/12 19:15 | Cong An Ha Noi FC vs Bac Ninh
-https://live2.zktsva.app/live/307240.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhv2887md7.png" group-title="Gavang",25/12 19:30 | Ghaz Al Shamal vs Al-Naft SC
 https://live2.zktsva.app/live/306290.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66h8z960qo9.png" group-title="Gavang",25/12 19:45 | Emirates Club vs Dibba Al-Hisn
@@ -17,8 +7,6 @@ https://live2.zktsva.app/live/294335.m3u8
 https://live2.zktsva.app/live/289650.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1gh9v5pnmoe.png" group-title="Gavang",25/12 19:50 | Al Arabi(UAE) vs Forte Virtus
 https://live2.zktsva.app/live/301238.m3u8
-#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hx9j8zqo9.png" group-title="Gavang",25/12 20:00 | C.A.Bizertin vs Progres Sakiet Eddaier
-https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l7oqdehgvljlr51.png" group-title="Gavang",25/12 20:00 | Stade tunisien vs Jeunesse Sportive Omrane
 https://live2.zktsva.app/live/301263.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/8yomo4h1w884q0j.png" group-title="Gavang",25/12 20:30 | Al Zawraa SC vs Al Karma
@@ -83,106 +71,106 @@ https://live2.zktsva.app/live/294335.m3u8
 https://live2.zktsva.app/live/795819.m3u8
 #EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn2po3m0v.png" group-title="Gavang",26/12 23:15 | Avellino vs Juve Stabia
 https://live2.zktsva.app/live/303098.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/2ff3c6a0bc1b8b688fb0b8fa15c34b0a.png!w80" group-title="Football",2026-12-25 14:30 | Seoul Knights vs Seoul Samsung Thunders | BLV BLV 247
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h68n29moj.png" group-title="Gavang",27/12 00:15 | Oud-Heverlee Leuven vs KVC Westerlo
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phjde7pm2w.png" group-title="Gavang",27/12 00:30 | Hull City vs Liverpool
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/6ypq3nhvdp86md7.png" group-title="Gavang",27/12 00:45 | Kilmarnock F.C. vs Rangers F.C.
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghndj3vm0v.png" group-title="Gavang",27/12 02:45 | Standard Liege vs Union Saint-Gilloise
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxdp5nqo9.png" group-title="Gavang",27/12 02:45 | RAAL La Louvière vs SK Beveren
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhgd4xjrep.png" group-title="Gavang",27/12 03:00 | Newcastle United vs Manchester City
+https://live2.zktsva.app/live/126492.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4hyeo56q86.png" group-title="Gavang",27/12 09:00 | CS Cartagines vs LD Alajuelense
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwj5l3ryo.png" group-title="Gavang",27/12 11:15 | Melbourne City Women vs Sydney FC Women
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkj89jr1g.png" group-title="Gavang",27/12 12:50 | Adelaide United Women vs Central Coast Mariners Women
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/2y8m4zh5o3xpql0.png" group-title="Gavang",27/12 14:00 | Melbourne City vs Auckland FC
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh82y10qwz.png" group-title="Gavang",27/12 15:30 | Bhayangkara Presisi Indonesia FC vs Persatuan sepak bola Indonesia Kediri
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y0or5jh8pl8vqwz.png" group-title="Gavang",27/12 16:00 | Adelaide United vs Central Coast Mariners
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgvzlxq82.png" group-title="Gavang",27/12 18:00 | GD Chaves vs SCU Torreense
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/23xmvkh65dezqg8.png" group-title="Gavang",27/12 18:00 | Chonburi FC vs Sukhothai FC
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/zp5rzghgkzn9q82.png" group-title="Gavang",27/12 18:00 | Ratchaburi FC vs Rasisalai United
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/1l4rjnh97z8om7v.png" group-title="Gavang",27/12 18:30 | Sisaket United vs Pattani
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghlj74nmoe.png" group-title="Gavang",27/12 18:30 | Modena vs Palermo
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4jwq2ghn2v82m0v.png" group-title="Gavang",27/12 19:00 | BG Pathum United vs Lamphun Warriors
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/pxwrxlhyk8v7ryk.png" group-title="Gavang",27/12 19:00 | Persib Bandung vs PSIM Yogyakarta
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h63wgxq86.png" group-title="Gavang",27/12 19:15 | Kuching City FC vs Star City Football Club
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/4wyrn4h61nklq86.png" group-title="Gavang",27/12 19:30 | Anderlecht vs Sint-Truidense
+https://live2.zktsva.app/live/432017.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxdp2dqo9.png" group-title="Gavang",27/12 21:00 | Coventry City vs Chelsea
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/n54qllhngxoxqvy.png" group-title="Gavang",27/12 21:00 | AVS Futebol SAD vs Porto B
+https://live2.zktsva.app/live/306290.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/y39mp1h6lw3vmoj.png" group-title="Gavang",27/12 21:00 | Cremonese vs Ascoli
+https://live2.zktsva.app/live/301263.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/k82rekhgk6vvrep.png" group-title="Gavang",27/12 21:00 | ACD Virtus Entella vs Benevento
+https://live2.zktsva.app/live/289650.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/318q66hxe2o0qo9.png" group-title="Gavang",27/12 21:00 | Mantova vs Padova
+https://live2.zktsva.app/live/741294.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph41yonr8k.png" group-title="Gavang",27/12 21:00 | SudTirol vs Carrarese
+https://live2.zktsva.app/live/307240.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/l5ergph4j69lr8k.png" group-title="Gavang",27/12 22:00 | Racing Genk vs KVSK Lommel
+https://live2.zktsva.app/live/796315.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghlwyz7moe.png" group-title="Gavang",27/12 22:00 | Enppi vs Bank El Ahly
+https://live2.zktsva.app/live/795819.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/x7lm7phj47x0m2w.png" group-title="Gavang",27/12 22:00 | Accra Hearts of Oak vs Ashanti Gold
+https://live2.zktsva.app/live/304565.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/dn1m1ghly303moe.png" group-title="Gavang",27/12 22:30 | Santa Clara vs CF Estrela Amadora SAD
+https://live2.zktsva.app/live/931452.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/vjxm8ghen22kr6o.png" group-title="Gavang",27/12 23:00 | Al Nassr vs Al-Wasl SC
+https://live2.zktsva.app/live/301238.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/965mkyhkv5lpr1g.png" group-title="Gavang",27/12 23:15 | Cesena vs Pisa
+https://live2.zktsva.app/live/303098.m3u8
+#EXTINF:-1 group-title="Source 1" tvg-logo="https://bdshtp.github.io/gavang_playlist/logos/gavang/ednm9whwl40wryo.png" group-title="Gavang",27/12 23:30 | Manchester United vs Nottingham Forest
+https://live2.zktsva.app/live/294335.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/8f6a96375a4c1fb7540460af4bd51c27.png!w80" group-title="Football",2026-12-25 22:00 | AL Minaa vs Al Jolan SC | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/eba4bbba15054de591179e0001ab718b.png!w80" group-title="Football",2026-12-25 15:30 | Sydney vs Illawarra Hawks | BLV BLV ROCKSTAR
+https://play2.ubiutpp.com/live/11744198041_1107217341_adaptive.m3u8?txSecret=74157b11f10056514ebbbe212749d3b2&txTime=6B2EA4DA&t=1798215370470
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/8e8af327f53451563a715a0e1be48668.png!w80" group-title="Football",2026-12-25 22:00 | Al-Ittifaq vs FC A'Ali | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/0fa22db02182e418b4982b5be594bdf9.png!w80" group-title="Football",2026-12-25 16:00 | Ayeyawady vs Shan United | BLV 
+https://play5.ubiutpp.com/live/111780181599_1134036779_adaptive.m3u8?txSecret=05bcd8b0a9deb9f3a669d3acb8e04231&txTime=6B2EA4DA&t=1798215370470
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/1eabcf4f6eb3d6c739699f06a3033217.png!w80" group-title="Football",2026-12-25 22:00 | Manama Club vs Al Najma | BLV 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://play4.ubiutpp.com/live/111457479498_962996379_adaptive.m3u8?txSecret=9a346a73a8485e1128aec3e78d9a53e5&txTime=6B2EA4DA&t=1798215370471
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png!w80" group-title="Football",2026-12-25 22:35 | CLB Al Ahli vs Al Wahda | BLV 
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://play2.ubiutpp.com/live/11502333027_1606016898_adaptive.m3u8?txSecret=98f516b1ec50a103810ad8e8de42e0b6&txTime=6B2EA4DA&t=1798215370470
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80" group-title="Football",2026-12-26 00:00 | New York Knicks vs San Antonio Spurs | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/62df271d4693324655e258e10b20b913.png!w80" group-title="Football",2026-12-25 17:00 | CLB Zaqatala vs Shahdagh Qusar | BLV BLV TEPPY
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80" group-title="Football",2026-12-26 02:30 | Đội bóng rổ Boston Celtics vs Miami Heat | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/33860426.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/24cb68778b46e3795fa58ad593e98b5d.png!w80" group-title="Football",2026-12-25 18:00 | CLB AI Shorta vs CLB Al Quwa Al Jawiya | BLV BLV BÍ ĐAO
+https
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80" group-title="Football",2026-12-26 05:00 | Los Angeles Lakers vs Philadelphia 76ers | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/1125281dafbf06dad029825221e83d5a.png!w80" group-title="Football",2026-12-25 18:35 | Shanghai vs Shandong Hi-Speed | BLV BLV POCARI
+https
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80" group-title="Football",2026-12-26 08:00 | Minnesota Timberwolves vs Oklahoma City Thunder | BLV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/19919577.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/03173dab50b9418d1a834a91104d90a4.png!w80" group-title="Football",2026-12-25 19:00 | Liaoning Bengang vs Tianjin Pioneers | BLV BLV TARZAAN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/83032e9eafa32644d9f9c54c612a103d.png!w80" group-title="Football",2026-12-25 19:00 | Chainat vs Police Tero | BLV BLV SAMURAI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/07808742.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/f3dde7370cf875e4e657b4331b1b4a31.png!w80" group-title="Football",2026-12-25 19:15 | Cong An Ha Noi FC vs Bac Ninh | BLV BLV REVIVE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/1ae9f165a8fa40723f6524dd0e5de714.png!w80" group-title="Football",2026-12-25 19:30 | Ghaz Al Shamal vs Al Naft | BLV BLV LAVIE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/79665343.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/2573bf2c6c4ddc6dbce17e19c469d228.png!w80" group-title="Football",2026-12-25 19:45 | Emirates Club vs Dubba Al Husun | BLV BLV HỔ VẰN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/07428422.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/9352b8e0b9515b84abf716a32c42777e.png!w80" group-title="Football",2026-12-25 19:50 | Al Jazira vs CLB Al Dhafra | BLV BLV C2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/08552895.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/85e4815a287ffb7dae9cb3235c13de47.png!w80" group-title="Football",2026-12-25 19:50 | CLB Al Arabi vs FC Anh Hùng Vùng Vịnh | BLV BLV MONSTER
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/75915087.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/48f0465fe32a402280420e1f437efcbe.png!w80" group-title="Football",2026-12-25 20:00 | CLB C.A.Bizertin vs Progres Sakiet Eddaier | BLV BLV SPRITE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/75748097.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/7dce2557fda84aa53fac0b709d6581af.png!w80" group-title="Football",2026-12-25 20:00 | CLB Stade Tunisien vs Thể thao trẻ Omrane | BLV BLV REDBULL
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/49572724.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/17e3cb55af2ada9d234099c573f8a81e.png!w80" group-title="Football",2026-12-25 20:30 | Al Zawraa vs Al Karma | BLV BLV BÍ ĐAO
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/99121525.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/c2e153d0aab300e5ef811234c98cdbe6.png!w80" group-title="Football",2026-12-25 21:00 | Al Ramtha vs Al Wehdat | BLV BLV GIÀ LÀNG
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/14830711.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/8f6a96375a4c1fb7540460af4bd51c27.png!w80" group-title="Football",2026-12-25 22:00 | AL Minaa vs Al Jolan SC | BLV BLV REVIVE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/33982309.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/8e8af327f53451563a715a0e1be48668.png!w80" group-title="Football",2026-12-25 22:00 | Al-Ittifaq vs FC A'Ali | BLV BLV MOUNTAIN DEW
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/87547578.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/1eabcf4f6eb3d6c739699f06a3033217.png!w80" group-title="Football",2026-12-25 22:00 | Manama Club vs Al Najma | BLV BLV RỒNG ĐỎ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/88508431.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/05e87b1dbb904915a4a97fc095b73d20.png!w80" group-title="Football",2026-12-25 22:35 | CLB Al Ahli vs Al Wahda | BLV BLV LAVIE
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/79665343.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/49f8b0ef2ed529b44dba6ebb99a0d5ff.png!w80" group-title="Football",2026-12-26 00:00 | New York Knicks vs San Antonio Spurs | BLV BLV ROCKSTAR
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/82054853.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/884c1c1f5db46c170df3c34a8e213ec9.png!w80" group-title="Football",2026-12-26 02:30 | Đội bóng rổ Boston Celtics vs Miami Heat | BLV BLV TARZAAN
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/56998120.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/fa6f985041ec3f9729172380ae9cebf8.png!w80" group-title="Football",2026-12-26 05:00 | Los Angeles Lakers vs Philadelphia 76ers | BLV BLV 247
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/90865415.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/38794d0ac418d8f2d03bd17a2623f3ed.png!w80" group-title="Football",2026-12-26 08:00 | Minnesota Timberwolves vs Oklahoma City Thunder | BLV BLV POCARI
-#EXTVLCOPT:http-user-agent=Mozilla/5.0
-#EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/19919577.m3u8
+https
 #EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/df3f6f8bb17fd1c618f60f0b14637140.png!w80" group-title="Football",2026-12-26 10:30 | Golden State Warriors vs Denver Nuggets | BLV BLV Cozy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
@@ -211,18 +199,18 @@ https://live05.wecile.app/live/59444581.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https://live05.wecile.app/live/59444581.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/65ad5821ea90c2eb91c4c159c6e62745.png!w80" group-title="Football",2026-12-26 15:40 | CLB Western Sydney vs Newcastle Jets | BLV BLV LAVIE
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/65ad5821ea90c2eb91c4c159c6e62745.png!w80" group-title="Football",2026-12-26 15:40 | CLB Western Sydney vs Newcastle Jets | BLV BLV SAMURAI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/79665343.m3u8
+https://live05.wecile.app/live/07808742.m3u8
 #EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/649a85f258f62ec83a62983488e4b347.png!w80" group-title="Football",2026-12-26 18:00 | Buriram vs Bangkok Utd | BLV BLV PEPSI
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https://live05.wecile.app/live/59444581.m3u8
-#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/8c93ecb503f1153597997e095e0e3bc2.png!w80" group-title="Football",2026-12-26 18:30 | Prachuap vs Ayutthaya Utd | BLV BLV SAMURAI
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/8c93ecb503f1153597997e095e0e3bc2.png!w80" group-title="Football",2026-12-26 18:30 | Prachuap vs Ayutthaya Utd | BLV BLV LAVIE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
-https://live05.wecile.app/live/07808742.m3u8
+https://live05.wecile.app/live/79665343.m3u8
 #EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/basketball/team/46cf02209721e88c21a85f35faeaa5f1.png!w80" group-title="Football",2026-12-26 18:35 | Beijing Shougang vs Guangdong Southern Tigers | BLV BLV ROCKSTAR
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
@@ -483,6 +471,14 @@ https://live05.wecile.app/live/16226575.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0
 #EXTVLCOPT:http-referrer=https://giovang.co/
 https://live05.wecile.app/live/79665343.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/5898771001e107f09662d4a57e5de9e0.png!w80" group-title="Football",2026-12-27 23:15 | Cesena vs CLB Pisa | BLV BLV STING
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/14707124.m3u8
+#EXTINF:-1 group-title="Source 2" tvg-logo="https://img.cltvap.cc/football/team/d39ce586fd7278342dde33b3090b3f75.png!w80" group-title="Football",2026-12-27 23:30 | Manchester United vs Câu lạc bộ Bóng đá Nottingham Forest | BLV BLV REVIVE
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+#EXTVLCOPT:http-referrer=https://giovang.co/
+https://live05.wecile.app/live/33982309.m3u8
 #EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-nhan-dan-237001" group-title="Đang phát" , 25-12-2026 19:15 ⚽ Công an Hà Nội vs Bắc Ninh [LIVE] (Cá Nướng)
 https://cdnhls.xbdbotv.live/live/MTk4NzI5NTA6d2szdXRjYXFwcGxtN3IzeG5xdXB2NHRjOm5rNnE3M21zeW55MmVvNTczbGx4b3R1Yw/index.m3u8
 #EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-nhan-dan-237001" group-title="Đang phát" , 25-12-2026 19:15 ⚽ Công an Hà Nội vs Bắc Ninh [LIVE] (TÔM CHIÊN)
@@ -491,10 +487,6 @@ https://cdnhls.xbdbotv.live/live/MTk4NzI5NTA6dGljMHIwY2xmNjhsaWxyajl3eDMyeXd6Onc
 https://cdnhls.xbdbotv.live/live/MTk4NzI5NTA6ZjloaXUzaDRjanBxdHhoeGFvY3I1OGZkOnBnZTh1dzBmNXl1aGtuMHM5ODNuc3B3cw/index.m3u8
 #EXTINF:-1 group-title="Source 3" tvg-logo="https://d1c0s7hi3ugzoc.cloudfront.net/teams/cong-an-nhan-dan-237001" group-title="Đang phát" , 25-12-2026 19:15 ⚽ Công an Hà Nội vs Bắc Ninh [LIVE] (ASAHI)
 https://cdnhls.xbdbotv.live/live/MTk4NzI5NTA6aGY1ODc5dDVoeXprdGJiajd3azBucmU2OnB3ZzhiOXV5cmNjNTltc3dweHExb2lwdg/index.m3u8
-#EXTINF:-1 group-title="Source 3" tvg-logo="https://biaomtv.link/wp-json/s8-image/bcb0606e-0d80-463a-90fc-1e42e19f80da" group-title="Sắp diễn ra" , 25-12-2026 23:00 ⚽ Ayeyawady united vs Shan United (NGƯỜI BẠC)
-https://hls.lauthaitv.cc/live/ayeya-shan-myapro/index.m3u8
-#EXTINF:-1 group-title="Source 3" tvg-logo="https://biaomtv.link/wp-json/s8-image/5cc55d59-c8d8-461f-bc72-ef61ce6dfd3c" group-title="Sắp diễn ra" , 26-12-2026 01:00 ⚽ Al Shorta vs Al Quwa Al Jawiya (NGƯỜI TRÂU)
-https://hls.lauthaitv.cc/live/shorta-quwa-irq/index.m3u8
 #EXTINF:-1 group-title="Source 3" tvg-logo="https://biaomtv.link/wp-json/s8-image/25dafec7-eb6b-42c0-ac37-7c5c3517c2d3" group-title="Sắp diễn ra" , 26-12-2026 01:30 ⚽ Nassaji Mazandaran vs Sanat-Naft (NGƯỜI THỎ)
 https://hls.lauthaitv.cc/live/nassa-sanat-irnpro/index.m3u8
 #EXTINF:-1 group-title="Source 3" tvg-logo="https://biaomtv.link/wp-json/s8-image/38236111-2589-453f-b03d-04f7cd5d70f5" group-title="Sắp diễn ra" , 26-12-2026 02:15 ⚽ Cong An Ha Noi FC vs Bac Ninh FC (NGƯỜI KHỈ)
